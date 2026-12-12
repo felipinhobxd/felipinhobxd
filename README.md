@@ -18,13 +18,7 @@ Student in Curitiba, Brazil · Software & hardware enthusiast · Future electric
 
 ---
 
-## A little about me
-
-I'm Felipe, a student from Curitiba who enjoys understanding how things work—from computer hardware and electrical systems to the software people use every day. I build projects to explore ideas, learn by doing, and share what I discover. My goal is to become an electrician. ⚡
-
 ## Featured projects
-
-A few things I've built and explored. Each project has a place to try it or learn more, along with its source code.
 
 | Project | What you can do | Explore |
 | :--- | :--- | :--- |
@@ -37,8 +31,6 @@ A few things I've built and explored. Each project has a place to try it or lear
 <sub>More experiments, including Pokémon Auction and ChatDeusApp, are in my [portfolio](https://felipeve.vercel.app/#projects).</sub>
 
 ## Languages & technologies
-
-These are some of the languages and tools I've used in my projects.
 
 ### Languages
 
@@ -63,8 +55,6 @@ These are some of the languages and tools I've used in my projects.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" title="PostgreSQL">
 </p>
 
-## GitHub at a glance
-
 <div align="center">
   <a href="https://github.com/felipinhobxd?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=felipinhobxd&show_icons=true&theme=tokyonight&hide_border=true" alt="Felipe's public GitHub statistics" height="170"></a>
   <a href="https://github.com/felipinhobxd?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipinhobxd&layout=compact&theme=tokyonight&hide_border=true" alt="Languages in Felipe's public repositories by code size" height="170"></a>
@@ -72,13 +62,11 @@ These are some of the languages and tools I've used in my projects.
   <a href="https://github.com/felipinhobxd"><img src="https://streak-stats.demolab.com/?user=felipinhobxd&theme=tokyonight&hide_border=true" alt="Felipe's GitHub contribution streak"></a>
 </div>
 
-<sub>Language percentages reflect repository code size. GitHub statistics are provided by public community services.</sub>
-
 ---
 
 <div align="center">
 
-**Have a look around — and thanks for visiting!**
+**Thanks for visiting!**
 
 [Portfolio](https://felipeve.vercel.app/) &nbsp;·&nbsp; [Email](mailto:felipinhovecoski@gmail.com)
 
