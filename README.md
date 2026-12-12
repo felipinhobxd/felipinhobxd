@@ -34,11 +34,39 @@ I like following an idea until I understand how it works, whether that means loo
 
 <sub>More experiments, including Pokémon Auction and ChatDeusApp, are in my [portfolio](https://felipeve.vercel.app/#projects).</sub>
 
-### Tools I explore
+### Languages
 
-**Languages** &nbsp; TypeScript · JavaScript · Python · SQL  
-**Web & data** &nbsp; React · Vite · Next.js · Supabase · PostgreSQL  
-**Other tools** &nbsp; Git · Playwright · Twitch and YouTube integrations · OBS
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript" title="TypeScript"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" title="JavaScript"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="42" height="42" alt="Python" title="Python"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="SQL / PostgreSQL" title="SQL / PostgreSQL"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="42" height="42" alt="Java" title="Java"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="42" height="42" alt="HTML" title="HTML"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="42" height="42" alt="CSS" title="CSS">
+</p>
+
+### Web & data
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="42" height="42" alt="React" title="React"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitejs/vitejs-original.svg" width="42" height="42" alt="Vite" title="Vite"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" width="42" height="42" alt="Next.js" title="Next.js"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js" title="Node.js"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" width="42" height="42" alt="Supabase" title="Supabase"> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" title="PostgreSQL">
+</p>
+
+### GitHub statistics
+
+<div align="center">
+  <a href="https://github.com/felipinhobxd?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=felipinhobxd&show_icons=true&theme=tokyonight&hide_border=true" alt="Felipe's public GitHub statistics" height="170"></a>
+  <a href="https://github.com/felipinhobxd?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipinhobxd&layout=compact&theme=tokyonight&hide_border=true" alt="Languages in Felipe's public repositories by code size" height="170"></a>
+  <br>
+  <a href="https://github.com/felipinhobxd"><img src="https://streak-stats.demolab.com/?user=felipinhobxd&theme=tokyonight&hide_border=true" alt="Felipe's GitHub contribution streak"></a>
+</div>
+
+<sub>Language percentages reflect repository code size. GitHub statistics are provided by public community services.</sub>
 
 ---
 
