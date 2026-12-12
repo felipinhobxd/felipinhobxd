@@ -2,9 +2,9 @@
 
 # Hey, I'm Felipe 👋
 
-**Curious about how things work.**
+**Building things, learning how they work.**
 
-High school student in Curitiba, Brazil · Technology and hardware enthusiast · Future electrician ⚡
+Student in Curitiba, Brazil · Software & hardware enthusiast · Future electrician ⚡
 
 [**Explore my portfolio ↗**](https://felipeve.vercel.app/) &nbsp;&nbsp; · &nbsp;&nbsp; [Get in touch](mailto:felipinhovecoski@gmail.com)
 
@@ -18,11 +18,13 @@ High school student in Curitiba, Brazil · Technology and hardware enthusiast ·
 
 ---
 
-### A bit about me
+## A little about me
 
-I like following an idea until I understand how it works, whether that means looking inside a computer, exploring an AI tool or building a small application. My ambition is to become an electrician, and these repositories are where I share the software projects and experiments I explore along the way.
+I'm Felipe, a student from Curitiba who enjoys understanding how things work—from computer hardware and electrical systems to the software people use every day. I build projects to explore ideas, learn by doing, and share what I discover. My goal is to become an electrician. ⚡
 
-### Projects to explore
+## Featured projects
+
+A few things I've built and explored. Each project has a place to try it or learn more, along with its source code.
 
 | Project | What you can do | Explore |
 | :--- | :--- | :--- |
@@ -33,6 +35,10 @@ I like following an idea until I understand how it works, whether that means loo
 | 🎮 **ChatPlays** | Let live chat send game commands to a chosen window. | [Project](https://felipeve.vercel.app/projects/chat-plays/) · [Code](https://github.com/felipinhobxd/ChatPlays) |
 
 <sub>More experiments, including Pokémon Auction and ChatDeusApp, are in my [portfolio](https://felipeve.vercel.app/#projects).</sub>
+
+## Languages & technologies
+
+These are some of the languages and tools I've used in my projects.
 
 ### Languages
 
@@ -57,7 +63,7 @@ I like following an idea until I understand how it works, whether that means loo
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" title="PostgreSQL">
 </p>
 
-### GitHub statistics
+## GitHub at a glance
 
 <div align="center">
   <a href="https://github.com/felipinhobxd?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=felipinhobxd&show_icons=true&theme=tokyonight&hide_border=true" alt="Felipe's public GitHub statistics" height="170"></a>
@@ -72,7 +78,7 @@ I like following an idea until I understand how it works, whether that means loo
 
 <div align="center">
 
-**Thanks for stopping by!**
+**Have a look around — and thanks for visiting!**
 
 [Portfolio](https://felipeve.vercel.app/) &nbsp;·&nbsp; [Email](mailto:felipinhovecoski@gmail.com)
 
