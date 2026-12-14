@@ -6,7 +6,7 @@
 
 Student in Curitiba, Brazil · Software & hardware enthusiast · Future electrician ⚡
 
-[**Explore my portfolio ↗**](https://felipeve.vercel.app/) &nbsp;&nbsp; · &nbsp;&nbsp; [Get in touch](mailto:felipinhovecoski@gmail.com)
+[**Explore my portfolio ↗**](https://felipeve.vercel.app/) &nbsp;&nbsp; · &nbsp;&nbsp; [Get in touch](felipinhovecoski@gmail.com)
 
 <br>
 
